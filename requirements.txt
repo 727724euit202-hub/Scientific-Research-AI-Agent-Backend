@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-huggingface
+transformers
+torch
+chromadb
+pymupdf
+arxiv
+pydantic
+python-dotenv
